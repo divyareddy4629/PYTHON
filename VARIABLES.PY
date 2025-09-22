@@ -17,15 +17,15 @@ print(b)
 
 abc=2
 print(abc)
-'''
+
 5='divya'
-print(5)'''
+print(5)
 
 _a=5
 print(_a)
 
-'''a='python'
-print(a)'''
+a='python'
+print(a)
 
 K='PYTHON'
 print(k)
