@@ -1,0 +1,5 @@
+import functions
+
+
+functions.add(6,6)
+functions.sub(6,6)
